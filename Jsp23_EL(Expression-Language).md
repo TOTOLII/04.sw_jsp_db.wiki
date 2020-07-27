@@ -19,7 +19,11 @@
   sessiomScope : session 객체를 참조하는 객체     
   applicationScope : application 객체를 참조하는 객체    
        
-  param : 요청 파라미터를 참조하는 객체     
+  param : 요청 파라미터를 참조하는 객체       
+  request.getParameter("id") 로 받던 것을 ${ param.id}로 쓸 수 있음.          
+        
   paramValues : 요청 파라미터(배열)을 참조하는 객체     
-  initParam : 초기화 파라미터를 참조하는 객체     
+  initParam : 초기화 파라미터를 참조하는 객체      
+  String id = getServletContext().getInitParameter("id"); 로 받았던 값을 $ {initParam.id} 로 받을 수 있음          
+ 
   cookie : cookie 객체를 참조하는 객체     
