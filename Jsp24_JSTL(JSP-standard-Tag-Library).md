@@ -4,4 +4,8 @@
   JSTL의 경우 사용하고 있는 TOMCAT 컨테이너에 포함되어 있지 않으므로 별도의 설치가 필요하다.    
       
 * JSTL 라이브러리     
-  Core 
+  1. Core      
+  2. XML Processing     
+  3. I18N formatting     
+  4. SQL     
+  5. Functions     
