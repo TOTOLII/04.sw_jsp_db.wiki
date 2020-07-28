@@ -22,7 +22,7 @@
       반복문(for) : <c:forEach items="객체명" begin="시작 인덱스" end="끝 인덱스" step="증감식" var="변수명" varStatus="상태변수">      
       페이지 이동 : <c:redirct url="url주소">      
       파라미터 전달 : <c:praram name="파라미터명" value="값">
-       
+              
   2. XML Processing     
   3. I18N formatting     
   4. SQL     
