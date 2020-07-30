@@ -6,4 +6,23 @@
   5. DTO를 이용해 BListCommand로 응답값을 전달      
   6. BListCommand에서 BfrontController로 응답값 전달     
   7. BForntController에서 list.jsp로 응답값 전달      
+        
+* 글 내용 보기 페이지 만들기     
+  1. content_view.do (글 내용 보기 요청)     
+  2. BFrontController    
+  3. BContentCommand (DAO에 글 내용 보기 지시)       
+  4. BDao     
+  5. BContentCommand      
+  6. BFrontController     
+  7. content_view.jsp (글 내용 보기 화면)    
       
+* 글 내용 수정 페이지 만들기    
+  1. content_view.jsp (글 내용 보기 화면)      
+  2. BFrontController (글쓰기 로직 분기)       
+  3. BModifyCommand (DAO에 글 수정 지시)     
+  4. BDao (DB작업)       
+  5. BModifyCommand       
+  6. BFrontControoller       
+  7. List.jsp     
+
+  
