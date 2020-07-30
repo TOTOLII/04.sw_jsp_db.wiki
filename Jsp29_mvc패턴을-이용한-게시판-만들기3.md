@@ -23,6 +23,6 @@
   4. BDao (DB작업)       
   5. BModifyCommand       
   6. BFrontControoller       
-  7. List.jsp     
+  7. List.jsp (화면 출력)    
 
   
