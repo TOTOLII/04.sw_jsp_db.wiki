@@ -25,4 +25,10 @@
   6. BFrontControoller       
   7. List.jsp (화면 출력)    
 
-  
+* 글 삭제 페이지 만들기     
+  1. content_view.jps (글 내용 보기 화면)       
+  2. bFrontControler (글 삭제 로직 분기)     
+  3. BDeleteCommand (DAO에 글 삭제 지시)      
+  4. BDao (DB작업)        
+  5. BFrontController     
+  6. list.jsp  
