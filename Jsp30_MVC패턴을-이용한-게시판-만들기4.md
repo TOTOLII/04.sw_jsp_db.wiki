@@ -4,4 +4,6 @@
   3. BReplyCommand (DAO에 답변 저장 요청)    
   4. BDao    
   5. BDTO     
-  6. list.jsp (리스트 화면에 구현)    
+  6. BRelyCommand    
+  7. BFrontController    
+  8. content_view.jsp      
